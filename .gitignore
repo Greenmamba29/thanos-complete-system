@@ -87,8 +87,8 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
 parts/
 sdist/
 var/
@@ -190,3 +190,6 @@ docker-compose*.yml
 # Demo files (optional - uncomment if you want to exclude demo files)
 # demo-files/
 # sample-data/
+
+# THANOS local file storage (uploads + organized)
+web-app/storage/
